@@ -1,0 +1,23 @@
+#header-utama {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+#kotak-konten {
+    margin: 20px auto;
+    padding: 15px;
+    width: 50%;
+    background-color: #f9f9f9;
+}
+
+#footer-bawah {
+    background-color: #27ae60;
+    color: white;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+}
